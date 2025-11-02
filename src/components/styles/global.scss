@@ -1,0 +1,17 @@
+@import './variables';
+@import './mixins';
+
+body {
+  font-size: $font-size-base;
+  background: linear-gradient(to bottom, $secondary-color-a, #212529 );
+  color: $primary-color-a;
+  margin: 0;
+  padding: 0;
+  font-family: $font-family-base-a;
+  box-sizing: border-box;
+
+}
+
+img {
+  @include responsive-img;
+}

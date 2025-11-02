@@ -1,0 +1,155 @@
+@import "../styles/variables";
+@import "../styles/mixins";
+@import "../styles/global.scss";
+
+header {
+  display: flex;
+  justify-content: center;
+  margin-top: 0;
+  position: relative;
+  z-index: 1000;
+  user-select: none;
+  cursor: default;
+
+  h1 {
+    font-size: 6em;
+    margin: 0 20px;
+    border-bottom: 1px solid $secondary-color-c;
+    color: $background-color;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.6);
+  }
+
+  @include responsive(md) {
+    font-size: 2em;
+  }
+
+  @include responsive(sm) {
+    font-size: 1.5em;
+    margin-top: 8%;
+    text-align: center;
+  }
+
+  @include responsive(xs) {
+    font-size: 60%; //
+    margin-top: 4%;
+  }
+}
+
+@include responsive(md) {
+}
+
+@include responsive(sm) {
+}
+
+@include responsive(xs) {
+}
+
+nav {
+  display: flex;
+  font-size: 2em;
+  flex-direction: row;
+  gap: 2em;
+  padding: 10px 0;
+  background-color: $secondary-color-b;
+  position: relative;
+  user-select: none;
+  margin-top: 4%;
+
+  @include responsive(md) {
+    // tablets
+    gap: 6px;
+  }
+
+  @include responsive(sm) {
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    gap: 24px;
+
+    a {
+      margin-left: 18%;
+      -webkit-tap-highlight-color: transparent;
+    }
+  }
+
+  @include responsive(xs) {
+    background-color: $secondary-color-a;
+    font-size: 1em;
+    margin-top: 2px;
+  }
+
+  @media (max-width: 400px) {
+    gap: 0;
+    padding: 0;
+    margin: 0;    
+  }
+
+  a {
+    text-decoration: none;
+    font-weight: bolder;
+    color: $secondary-color-g;
+    text-shadow: 2px 4px 4px $secondary-color-a;
+    cursor: pointer;
+
+    @include responsive(sm) {
+      font-size: 1em;
+      color: #fff;
+    }
+
+    @media (max-width: 400px) {
+    gap: 0;
+    padding: 0;
+    margin: 10 10 0 0 ; 
+
+    }
+  }
+
+  .nav-itens {
+    margin-left: 10%;
+
+    @include responsive(sm) {
+      margin-left: 0;
+    }
+  }
+
+  .link {
+    padding: 8px 16px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  .ativo {
+    background-color: $success-color; // cor ativa
+    border-radius: 6px;
+    color: $primary-color-a;
+  }
+}
+
+.register-btn {
+  margin-left: 10%;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 40px auto;
+  
+
+  a {
+    color: $secondary-color-g;
+  }
+  
+  &:hover {
+    color: $secondary-color-a;
+    transform: translateY(-3px) scale(1.05);
+  }
+
+  @include responsive(sm) {
+    margin-left: 0;
+    width: 90%; // ocupa quase toda a largura da tela
+    padding: 20px 0;
+    font-size: 1em;
+  }
+}

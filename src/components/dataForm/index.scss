@@ -1,0 +1,163 @@
+@import "../styles/variables";
+@import "../styles/mixins";
+@import "../styles/global.scss";
+
+* {
+  box-sizing: border-box;
+}
+
+.form-register {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid;
+  padding: 100px;
+  gap: 50px;
+  border-radius: 8px;
+  overflow: hidden;
+
+  h2 {
+    margin-top: 0;
+    font-size: 3em;
+
+    @include responsive(xs) {
+      font-size: 2em;
+      text-align: center;
+    }
+  }
+
+  input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+
+    &::placeholder {
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    &:focus {
+      border-color: #4caf50; // verde suave
+      box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+    }
+
+    &:hover {
+      border-color: #999;
+    }
+  }
+
+  @media (max-width: 400px) {
+    border: none;
+    background-color: $secondary-color-b;
+    padding-top: 0;
+    display: flex;
+    gap: 20px;
+
+    h2 {
+      font-size: 2em;
+      font-weight: 400;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .input-name,
+    .input-email {
+      width: 300px;
+    }
+  }
+
+  .button-submit-register {
+    display: inline-block;
+    padding: 16px 12px;
+    margin-left: 22%;
+    border: none;
+    max-width: 300px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, $secondary-color-g, $secondary-color-c);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6 15px rgb(241, 255, 48);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    -webkit-tap-highlight-color: transparent; /* remove o highlight azul no iOS/Android */
+    outline: none; /* remove contorno */
+
+    &:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 10px 25px rgba(223, 226, 43, 0.527);
+      background: linear-gradient(
+        135deg,
+        $secondary-color-c,
+        $secondary-color-g
+      );
+      color: $secondary-color-a;
+      text-transform: uppercase;
+    }
+
+    &:active {
+      transform: translateY(-3px) scale(1.05);
+      background: linear-gradient(135deg, $primary-color-a, $primary-color-b);
+      text-transform: uppercase;
+    }
+
+    &:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 12px rgba(245, 131, 2, 0.3);
+      text-transform: uppercase;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50px;
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.4),
+        transparent
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      text-transform: uppercase;
+    }
+
+    &:hover::after {
+      opacity: 1;
+      text-transform: uppercase;
+    }
+  
+
+
+    @include responsive(sm) {
+      width: 20%;
+      margin-left: 38%;
+      padding: 10px 10px;
+    }
+
+    @include responsive(md) {
+      width: 20%;
+      margin-left: 38%;
+      padding: 10px 10px;
+    }
+  }
+
+  @include responsive(xs) {
+    .button-submit-register {
+      width: 100px;
+      margin-left: 80px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    .button-submit-register {
+      margin-left: 100px;
+    }
+  }
+
+}

@@ -1,0 +1,85 @@
+@import '../styles/variables';
+@import '../styles/mixins';
+@import '../styles/global.scss';
+
+
+
+.container-about {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+
+    h2 {
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: all 0.5s ease;
+        filter: blur(0);
+    }
+    p {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: $primary-color-a;
+        font-size: 1.2em;
+        font-weight: bold;
+        opacity: 0;
+        transition: opacity 0.5s ease, transform 0.5s ease;
+        text-align: center;
+        z-index: 2;  
+        
+        line-height: 1.6;
+        letter-spacing: 0.5px;
+        word-spacing: 2px;
+        max-width: 80%;
+    }
+
+    &:hover img {
+        filter: blur(4px) brightness(0.2);
+        transform: scale(1.05);
+    }
+
+    &:hover p {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.05);
+    }
+
+    @include responsive(md) {
+        p {
+        font-size: 22px;
+        }
+    }
+
+    @include responsive(sm) {
+        p {
+        font-size: 16px;
+        font-weight: 200;
+        }
+
+    }
+
+    @include responsive(xs) {
+        p {
+        font-size: 10px;
+        font-weight: 200;
+        
+        }
+    }
+
+    @media (max-width: 400px) {
+        p {
+            font-size: 0.6em;
+            padding: 0;
+            width: 100%;
+            font-weight: 600;
+        }
+    }
+
+}

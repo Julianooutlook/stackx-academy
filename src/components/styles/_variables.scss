@@ -1,0 +1,50 @@
+// === Cores base ===
+$primary-color-a: #fdfddd;
+$primary-color-b: #e1e1c2;
+$primary-color-c: #c5c5a6;
+$primary-color-d: #a9a98b;
+$primary-color-e: #8d8d70;
+
+$secondary-color-a: #000000;
+$secondary-color-b: #292929;
+$secondary-color-c: #fcff7f;
+$secondary-color-d: #eef172;
+$secondary-color-e: #e0e364;
+$secondary-color-f: #d1d657;
+$secondary-color-g: #c3c84a;
+
+
+$success-color: #28a745;
+$error-color: #eb4354;
+$background-color: #ffff;
+$text-color: #212529;
+
+// === Tipografia ===
+$font-family-base-a: "Exo 2", sans-serif;
+$font-family-base-b: "Vina Sans", sans-serif;
+$font-size-base: 16px;
+
+// === Espaçamento ===
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// === Larguras máximas ===
+$max-width-container: 1200px;
+
+// === Responsividade ===
+$breakpoint-xs: 480px; //celular pequeno
+$breakpoint-sm: 768px; //celular e alguns tablets
+$breakpoint-md: 1024px; //tablet
+$breakpoint-lg: 1280px; //desk
+
+// === Imagens ===
+// As imagens ocuparão 100% do container, mas mantendo proporção
+$img-max-width: 100%;
+$img-height-auto: auto;
+
+// === Bordas e sombras ===
+$border-radius: 12px;
+$box-shadow-light: 0 2px 6px rgba(0, 0, 0, 0.1);

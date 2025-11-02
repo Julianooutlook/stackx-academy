@@ -1,0 +1,28 @@
+// === Centralizar container ===
+@mixin container {
+  width: 90%;
+  max-width: $max-width-container;
+  margin: 0 auto;
+}
+
+// === Tornar imagem responsiva ===
+@mixin responsive-img {
+  max-width: $img-max-width;
+  height: $img-height-auto;
+  display: block;
+  object-fit: cover;
+  border-radius: $border-radius;
+}
+
+// === Breakpoints ===
+@mixin responsive($breakpoint) {
+  @if $breakpoint == xs {
+    @media (max-width: #{$breakpoint-xs}) { @content; }
+  } @else if $breakpoint == sm {
+    @media (max-width: #{$breakpoint-sm}) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: #{$breakpoint-md}) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: #{$breakpoint-lg}) { @content; }
+  }
+}

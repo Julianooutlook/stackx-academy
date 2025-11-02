@@ -1,0 +1,117 @@
+@import "../styles/variables";
+@import "../styles/mixins";
+@import "../styles/global.scss";
+
+.title-reviews {
+  h2 {
+    text-align: center;
+    color: $primary-color-a;
+    font-size: 2em;
+  }
+
+  @include responsive(md) {
+    h2 {
+      font-size: 3em;
+    }
+  }
+
+  @include responsive(sm) {
+
+  }
+
+  @include responsive(xs) {
+  }
+
+
+
+}
+
+
+.container-reviews {
+  display: flex;
+  align-items: center; // alinha verticalmente imagem e nome
+  gap: 10px; // espaçamento entre a imagem e o nome
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  align-items: stretch;
+
+  .container-reviews-users {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid;
+    width: 180px; // largura igual para todos
+    min-height: 220px; // altura igual para todos
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.05); // opcional para destaque
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); // leve sombra
+    text-align: center;
+    z-index: 1;
+  }
+
+
+  img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover; // garante que a imagem não deforme
+    margin-top: 10px;
+    display: block;
+  }
+
+  h3 {
+    color: $secondary-color-f;
+    position: static; // remove o position absolute
+    margin: 0; // evita espaçamento extra
+  }
+
+  .review {
+    color: $background-color;
+    font-size: small;
+  }
+
+  .stars-review {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: gold;
+    font-size: 14px;
+  }
+
+  @include responsive(md) {
+    img {
+      width: 100px;
+      height: 100px;
+    }
+
+    h3 {
+      font-size: 26px;
+    }
+
+    .review {
+      font-size: larger;
+    }
+  }
+
+  @include responsive(sm) {
+    .container-reviews-users {
+      display: flex;
+      flex: auto;
+    }    
+
+    .stars-review {
+      gap: 8px;
+      color: gold;
+      font-size: 16px;
+    }
+  }
+
+  @include responsive(xs) {
+    .review {
+      font-weight: 200;
+      font-size: 1.4em;
+    }
+  }
+}

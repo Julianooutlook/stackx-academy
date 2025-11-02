@@ -1,0 +1,142 @@
+@import "../styles/variables";
+@import "../styles/mixins";
+@import "../styles/global.scss";
+
+
+.container-plans {
+    display: flex;
+    margin-top: 4%;
+    justify-content: center;
+    align-items: center;  
+    
+    
+    @include responsive(md) {
+    }
+
+    @include responsive(sm) {
+    }
+
+    @include responsive(xs) {
+    }
+
+
+
+    ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap:40px;
+        padding: 0;
+        margin: 0;  
+        
+        @include responsive(sm) {
+            gap: 3px;
+            margin: 0 4px 0 4px;
+        }
+    
+        
+        @include responsive(xs) {
+            flex-direction: column;
+            gap: 20px;
+        }
+    }
+    
+    .list-iten {
+        
+        flex-direction:column;
+        display: flex;
+        align-items: center;
+        max-width: 300px;
+        padding: 0; // <-- zera padding
+        list-style: none; // garante que não apareçam marcadores
+        max-width: 300px;
+
+        @include responsive(xs) {
+            max-width: 480px;
+            margin-bottom: 6px;
+            border: 1px solid $secondary-color-c;
+            padding-bottom: 8px;
+            border-radius: 4px;
+        }
+    }
+
+    h3 {
+        color: $secondary-color-c;
+        text-align: center;
+
+        @include responsive(xs) {
+            font-size: 2em;
+            margin-top: 0;
+        }
+    }
+
+    p {
+        margin-top: 0;
+        white-space: normal;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 90%;
+        line-height: 1.4; // melhora legibilidade
+        color: $primary-color-a;
+        text-align: center;
+
+        @include responsive(xs) {
+            font-size: 1.2em;
+        }
+    }
+
+    img {
+        width: 600px;
+        height: 300px ;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        transition: filter 0.3s ease, transform 0.3s ease;
+        border: 1px solid;
+    }
+
+    .span-price {
+        color: $success-color;
+
+        @include responsive(xs) {
+            margin-bottom: 10px;
+            font-size: larger;
+        }
+    }
+
+    .button-select-plan {
+        margin-top: 4px;
+        text-transform: uppercase;
+        border: none;
+        border-radius: 8px;
+        padding: 12px 20px;
+        cursor: pointer;
+        background-color: $secondary-color-e;
+        transition: all 0.3s ease-in-out;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        box-shadow:  0 2px 6px rgba(0, 0, 0, 0.15);
+        color: $secondary-color-b;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+        &:hover {
+            transform: scale(1.05);
+            background-color: $secondary-color-f;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        @include responsive(xs) {
+            margin-top: 0;
+        }
+    }
+}
+
+.plan-selected {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 4%;
+    
+}

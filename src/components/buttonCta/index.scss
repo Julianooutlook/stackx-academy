@@ -1,0 +1,60 @@
+@import '../styles/variables';
+@import '../styles/mixins';
+@import '../styles/global.scss';
+
+.cta-button {
+    position: relative; 
+    display: inline-block;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, $secondary-color-g, $secondary-color-c);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6 15px rgb(241, 255, 48);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    &:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 10px 25px rgba(223, 226, 43, 0.527);
+        background: linear-gradient(135deg, $secondary-color-c, $secondary-color-g);
+        color: $secondary-color-a;
+        text-transform: uppercase;
+
+    }
+
+    &:active {
+        transform: translateY(-3px) scale(1.05);
+        background: linear-gradient(135deg, $primary-color-a, $primary-color-b);
+        text-transform: uppercase;
+
+    }
+
+    &:active {
+        transform: translateY(0);
+        box-shadow: 0 4px 12px rgba(245, 131, 2, 0.3);
+        text-transform: uppercase;
+
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50px;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), transparent);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        text-transform: uppercase;
+
+    }
+
+    &:hover::after {
+        opacity: 1;
+        text-transform: uppercase;
+
+    }
+}
